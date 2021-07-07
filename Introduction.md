@@ -6,7 +6,7 @@ In this game the player is tasked to shootdown viruses across levels to defeat t
 ***
 ## The "Why we made it" and Inspiration
 
-The game was made as a submition to the Let's Code Coimbatore V2 hosted by KGiSL College. The inspiration of the story was taken from the Covid-19 pandemic of 2019-2020.
+The game was made as a submission to the Let's Code Coimbatore V2 hosted by KGiSL College. The inspiration of the story was taken from the Covid-19 pandemic of 2019-2020.
 
 ***
 ## The oncoming pages
